@@ -1,0 +1,6 @@
+- Definition of Done
+    - Tests erfolgreich
+    - Coding-Standards
+    - Deployment
+    - Pull-Request
+    - sollten uns nicht dafür schämen
