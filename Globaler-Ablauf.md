@@ -5,7 +5,7 @@
     - Im aktuellen Chrome oder Firefox ausprobiert
     - Code (Test) Coverage 100% außer in Ausnahmefällen
     - Codings Standards einhalten (tbd)
-    - Dokumentation für Design und Architekturentscheidungen (alle öffentlichen Methoden mit YARD annotiert)
+    - Dokumentation für Design und Architekturentscheidungen (WIKI + alle öffentlichen Methoden mit YARD annotiert)
     - Refactored Code
 * PR aufmachen
 * Abnahme eines unbeteiligten Teammitglieds
