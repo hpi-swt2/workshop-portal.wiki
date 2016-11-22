@@ -5,9 +5,10 @@
     - Im aktuellen Chrome oder Firefox ausprobiert
     - Code (Test) Coverage 100% außer in Ausnahmefällen
     - Codings Standards einhalten (tbd)
-    - Dokumentation für Design und Architekturentscheidungen (mehr tbd mit SMs)
+    - Dokumentation für Design und Architekturentscheidungen (alle öffentlichen Methoden mit YARD annotiert)
     - Refactored Code
 * PR aufmachen
 * Abnahme eines unbeteiligten Teammitglieds
 * Merge in dev
-* dev läuft auf Heroku, POs können drüber schauen
+* dev läuft auf Heroku, POs können drüber schauen, Issue wird geschlossen
+* PO akzeptiert Feature und archiviert dann das Issue auf waffle.io in der DONE Spalte
