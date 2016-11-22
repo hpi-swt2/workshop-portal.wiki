@@ -8,5 +8,6 @@
 
 
 
-https://badge.waffle.io/hpi-swt2/workshop-portal.svg?label=ready&label=team-tobi&title=Ready
-[![Stories in Ready](https://badge.waffle.io/hpi-swt2/workshop-portal.svg?search=us_3&title=Ready)](http://waffle.io/hpi-swt2/workshop-portal) 
+[![Stories in Ready](https://badge.waffle.io/hpi-swt2/workshop-portal.svg?label=ready&label=team-tobi&title=Ready)](http://waffle.io/hpi-swt2/workshop-portal?search=US_3) 
+
+[![Stories in Progress](https://badge.waffle.io/hpi-swt2/workshop-portal.svg?label=in progress&label=team-tobi&title=In Pogress)](http://waffle.io/hpi-swt2/workshop-portal?search=US_3) 
