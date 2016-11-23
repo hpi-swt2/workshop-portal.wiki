@@ -3,7 +3,7 @@
 * Ready ist ready (also theoretisch bereit zum Anfangen, alle Abhängigkeiten bereits erledigt), nicht unbedingt aktueller Sprint
 
 ## git
-Verb im Imperativ als commit message Beginn (z.B. Add, Change, Fix etc.)
+* Verb im Imperativ als commit message Beginn (z.B. Add, Change, Fix etc.)
 * Siehe auch http://chris.beams.io/posts/git-commit/
     1. Separate subject from body with a blank line
     2. Limit the subject line to 50 characters
