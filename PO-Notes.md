@@ -5,5 +5,5 @@ TODO:
 Customer questions
 - allergies and eating habits in profile?
 - additional information field for applications (e.g. for eating habits)
-- Landing page content
+- Landing page content (calendar, ... )
 - (low priority) customization of the application fields
