@@ -1,3 +1,9 @@
 TODO:
 
 - think about alternative acceptance for accepted applicants who canceled the participation. 
+
+Customer questions
+- allergies and eating habits in profile?
+- additional information field for applications (e.g. for eating habits)
+- Landing page content
+- (low priority) customization of the application fields
