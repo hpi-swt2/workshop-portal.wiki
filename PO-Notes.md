@@ -8,3 +8,4 @@ Customer questions
 - Landing page content (calendar, ... )
 - (low priority) customization of the application fields
 - confirmation link for account creation.
+- grouping of participants 
