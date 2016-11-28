@@ -9,3 +9,4 @@ Customer questions
 - (low priority) customization of the application fields
 - confirmation link for account creation.
 - grouping of participants 
+- csv Export important or is PDF to print okay?
