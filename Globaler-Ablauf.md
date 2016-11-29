@@ -10,5 +10,5 @@
 * PR aufmachen
 * Abnahme eines unbeteiligten Teammitglieds
 * Merge in dev
-* dev läuft auf Heroku, POs können drüber schauen, Issue wird geschlossen
+* dev läuft auf Heroku, POs können drüber schauen, Issue wird geschlossen (zB per commit-message)
 * PO akzeptiert Feature und archiviert dann das Issue auf waffle.io in der DONE Spalte
