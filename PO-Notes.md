@@ -1,6 +1,6 @@
 TODO:
 
-- think about alternative acceptance for accepted applicants who canceled the participation. 
+- think about alternative acceptance for accepted applicants who canceled the participation. -> 4. Nachrückerzustand durch Lisa's Team
 
 Customer questions
 - allergies and eating habits in profile? -> JA
