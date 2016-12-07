@@ -1,3 +1,4 @@
+**Note: NOT YET IN DEV. #**
 # Setup
 1. Install figaro gem via `bundle install` 
 2. Run `bundle exec figaro install`
