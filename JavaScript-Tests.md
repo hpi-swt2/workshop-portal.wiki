@@ -37,8 +37,11 @@ You will need to run `bundle install` regardless of your environment and whether
 This is when you also need to install PhantomJS. For those of you using the Vagrant box, a simple `vagrant reload --provision` is sufficient to install PhantomJS. For those of you not using Vagrant, follow Tom's initial installation instructions:
 
 > **Ubuntu**: `apt-get install phantomjs`
+
 > **Mac**: `brew install phantomjs`
+
 > **Windows**: [https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-windows.zip](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.8-windows.zip)
+
 > If you encounter problems, detailed instructions can be found here: [https://github.com/teampoltergeist/poltergeist](https://github.com/teampoltergeist/poltergeist)
 
 # Troubleshooting
