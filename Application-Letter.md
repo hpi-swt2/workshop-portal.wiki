@@ -14,5 +14,5 @@ Show page:
 - Bearbeitungsbutton nach ablauf der deadline mittels css auf disabled gesetzt (außerdem Validierung im Model)
 
 Model:
-- Validierung der deadline mit einem Proc (http://stackoverflow.com/questions/6232099/rails-validation-if-proc-new-or-lambda ,
+- Validierung der deadline des events mit einem Proc (http://stackoverflow.com/questions/6232099/rails-validation-if-proc-new-or-lambda ,
 http://stackoverflow.com/questions/8848601/rails-how-to-validate-a-field-only-if-a-another-field-has-a-certain-value)
