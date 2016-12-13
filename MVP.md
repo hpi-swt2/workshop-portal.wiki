@@ -8,11 +8,11 @@ Das **Minimum Viable Product** soll im Allgemeinen folgende Funktionen erfüllen
  * Bewerbungen annehmen oder ablehnen
  * Zusagen/Absagen per Mail verschicken
 * Profil
- * Eintragen von Daten, die sich selten ändern und jede Bewerbung benötigt werden
+ * Eintragen von Daten, die sich selten ändern und bei jeder Bewerbung benötigt werden
 * Übersicht über eigene Bewerbungen
  * Liste von aktuellen/vergangenen Bewerbungen
  * Status ob angenommen/abgelehnt/vorbei
- * Hochladen von Einverständnis-Erklärungen
+ * Hochladen von Einverständnis-Erklärungen der Eltern bei minderjährigen Teilnehmer(innen)
 * Verschiedene Rollen/Rechte
  * Einteilung in Schüler, Tutoren, Organisatoren und Admins
  * Zugriff auf Seiten/Aktionen nur entsprechend der Rechte
