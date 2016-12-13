@@ -17,4 +17,7 @@ Das **Minimum Viable Product** soll im Allgemeinen folgende Funktionen erfüllen
  * Einteilung in Schüler, Tutoren, Organisatoren und Admins
  * Zugriff auf Seiten/Aktionen nur entsprechend der Rechte
 * Versenden von organisatorischen Informationen per Mail
+
+***
+
 ![You da real mvp](https://i.ytimg.com/vi/HuNEdiMkIgA/maxresdefault.jpg)
