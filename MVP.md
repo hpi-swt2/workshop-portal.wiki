@@ -15,4 +15,5 @@ Das **Minimum Viable Product** soll im Allgemeinen folgende Funktionen erfüllen
  * Hochladen von Einverständnis-Erklärungen
 * Verschiedene Rollen/Rechte
  * Einteilung in Schüler, Tutoren, Organisatoren und Admins
+ * Zugriff auf Seiten/Aktionen nur entsprechend der Rechte
 * Versenden von organisatorischen Informationen per Mail
