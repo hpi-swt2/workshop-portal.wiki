@@ -1,7 +1,6 @@
 Das **Minimum Viable Product** soll im Allgemeinen folgende Funktionen erfüllen:
-* Erstellung von Events
+* Erstellung und Bearbeitung von Events
  * Festlegen von Zeiträumen und relevanten Daten
- * Bearbeiten von Events
 * Bewerbung auf Events (Schüler)
  * Eintragen von wichtigen Daten
  * Bearbeitung von Bewerbung bis zur Deadline
@@ -10,7 +9,7 @@ Das **Minimum Viable Product** soll im Allgemeinen folgende Funktionen erfüllen
  * Zusagen/Absagen per Mail verschicken
 * Profil
  * Eintragen von Daten, die sich selten ändern und jede Bewerbung benötigt werden
-* Übersicht über Bewerbungen
+* Übersicht über eigene Bewerbungen
  * Liste von aktuellen/vergangenen Bewerbungen
  * Status ob angenommen/abgelehnt/vorbei
  * Hochladen von Einverständnis-Erklärungen
