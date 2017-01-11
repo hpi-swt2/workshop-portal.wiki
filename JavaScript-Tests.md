@@ -46,6 +46,6 @@ This is when you also need to install PhantomJS. For those of you using the Vagr
 
 # Troubleshooting
 
-*   A bunch of tests fail and you receive `Could not find cliver-0.3.2 in any of the sources` when running them: **Execute** `**bundle install**`
-*   A bunch of tests fail and there is no `Run options: exclude {:js=>true}` right after you type `rspec`: **You don't have the latest changes from** `**dev**` **in your branch. Execute** `**git fetch**` **and** `**git merge dev**`**.**
+*   A bunch of tests fail and you receive `Could not find cliver-0.3.2 in any of the sources` when running them: **Execute`bundle install`**
+*   A bunch of tests fail and there is no `Run options: exclude {:js=>true}` right after you type `rspec`: **You don't have the latest changes from `dev` in your branch. Execute `git fetch` and `git merge dev`**.
 *   A bunch of tests fail although you have installed PhantomJS and you receive an error coming directly from it: **Your development configuration might not be able to handle PhantomJS's headless browser. Nils reported it wouldn't work for him in _Bash on Windows_. Consider to ask me or Google, or, at last resort, uninstalling PhantomJS to skip the tests.**
