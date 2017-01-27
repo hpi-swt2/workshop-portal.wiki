@@ -1,0 +1,15 @@
+## Globale Limits:
+6 in ready
+4 in acceptance
+
+## Team Helene:
+* Team Organizer & Ansprechpartner: Bjarne
+* Limits: 5 Issues in progress & review zusammen
+
+## Team Tobi:
+Limits: 3 Issues in progress und 2 in review
+
+## Team Hendrik:
+
+
+## Team Lisa:
