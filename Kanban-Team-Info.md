@@ -6,8 +6,9 @@
 * Team Organizer & Ansprechpartner: Bjarne
 * Limits: 5 Issues in progress & review zusammen
 
-## Team Tobi:
-Limits: 3 Issues in progress und 2 in review
+## Team Tobi
+* Team Organizer & Ansprechpartner & MeetingProtokoll: Eva
+* Limits: 3 Issues in progress und 2 in review
 
 ## Team Hendrik:
 
