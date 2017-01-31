@@ -14,3 +14,5 @@
 
 
 ## Team Lisa:
+* Team Organizer & Ansprechpartner: Cornelius
+* Limits: 5 Issues in progress & review zusammen
