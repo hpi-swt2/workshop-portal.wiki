@@ -12,7 +12,7 @@
 
 ## Team Hendrik:
 * Ansprechpartner: Nils T. (Protokoll: Nils S.)
-* Limits: 3 Issues in progress und 1 in review
+* Limits: 4 Issues in progress und 1 in review
 
 ## Team Lisa:
 * Team Organizer & Ansprechpartner: Cornelius
