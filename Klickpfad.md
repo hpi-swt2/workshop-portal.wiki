@@ -25,3 +25,10 @@
  4. E-Mail schreiben, dafür Vorlage nutzen
  5. Versenden
 6. User: Angenommen E-mail einsehen:
+ 1. Einverständniserklärung hochladen
+7. Organisator: Übersicht der Einverständniserklärung
+ 1. Prüfen, wer hochgeladen hat
+ 2. Namensschilder generieren (mit HPI-Logo)
+ 3. Essgewohnheiten ansehen
+ 4. Nachrücker auswählen
+
