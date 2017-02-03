@@ -22,5 +22,6 @@
  1. Bewerbungsschreiben ansehen
  2. Buttons setzen -> “Angenommen”, “Abgelehnt” & “Nachrücker”
  3. “Zusagen versenden” drücken
- 4. E-Mail schreiben und versenden
+ 4. E-Mail schreiben, dafür Vorlage nutzen
+ 5. Versenden
 6. User: Angenommen E-mail einsehen:
