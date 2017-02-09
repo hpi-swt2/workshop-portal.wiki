@@ -1,6 +1,5 @@
-1. Startseite zeigen 
-2. Als Organisator einloggen
-3. Organisator: Veranstaltung anlegen
+1. Als Organisator einloggen
+2. Organisator: Veranstaltung anlegen
  1. Veranstaltung -> “neu”
  2. Daten eingeben
     * Veranstaltungstyp: öffentlich
@@ -13,6 +12,7 @@
     * Kenntnisstand: Fortgeschrittene
     * Bewerbungsschluss: gestern
     * Eigenes Feld: Klassenstufe und Programmiersprachenkenntnisse
+3. Startseite zeigen 
 4. User: Bewirbt sich auf Veranstaltung
  1. “Bewerben” drücken
  2. “Registrieren” -> Profil anlegen
