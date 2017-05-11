@@ -6,7 +6,7 @@
 
 [[Imprint Placeholder Values]]
 
-[[Log in Daten]]
+[[Sample Log In Data]]
 
 ## Models
 
