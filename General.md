@@ -1,5 +1,11 @@
 [[Globaler Ablauf]]
 
+[[Wiki Rules]]
+
+[[Workflow]]
+
+[[History and Vision]]
+
 ## Waffle.io
 * Backlog ist Product Backlog, nicht Sprint Backlog (das kann man durch filtern nach Sprint einsehen)
 * Ready ist ready (also theoretisch bereit zum Anfangen, alle Abhängigkeiten bereits erledigt), nicht unbedingt aktueller Sprint
