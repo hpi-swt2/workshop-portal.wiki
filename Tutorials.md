@@ -1,5 +1,9 @@
-[[JavaScript Tests]]
+[[Set Up Guide - Deployment]]
 
-[[E Mail]]
+[[Set Up Guide Developer]]
 
-[[Deployment & Config]]
+[[Git, Branches and Pull Requests]]
+
+[[Ruby on Rails]]
+
+[[JavaScript, HTML and CSS]]
