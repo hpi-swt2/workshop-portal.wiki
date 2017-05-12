@@ -10,4 +10,5 @@ Besides that a nice feature that might be useful to user. Should be implemented.
 Apparently Data Protection only allows storing sensitive data for a limited amount of time. therefore we shouldn't ask at account creation for all data like street, country and so on but rather [for a limited set](https://github.com/hpi-schuelerklub/workshop-portal/issues/638) . Those should be moved to an application field on the long run. 
 
 **Opt In:**
+
 We need users [confirming their wish to create an account](https://github.com/hpi-schuelerklub/workshop-portal/issues/638). This should be done via e-mail w/ a link to click on in order to opt in.
