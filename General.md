@@ -1,10 +1,8 @@
-[[Globaler Ablauf]]
+[[History and Vision]]
 
 [[Wiki Rules]]
 
 [[Workflow]]
-
-[[History and Vision]]
 
 ## Waffle.io
 * Backlog ist Product Backlog, nicht Sprint Backlog (das kann man durch filtern nach Sprint einsehen)
