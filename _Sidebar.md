@@ -2,6 +2,6 @@
 
 [[Tutorials]]
 
-[[Use Cases and Functions]]
+[[Use Cases and Functionality]]
 
 [[Code Documentation]]
