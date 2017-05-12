@@ -1,6 +1,6 @@
 [[Set Up Guide - Deployment]]
 
-[[Set Up Guide Developer]]
+[[Set Up Guide - Developer]]
 
 [[Git, Branches and Pull Requests]]
 
