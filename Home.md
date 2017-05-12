@@ -1,4 +1,9 @@
 Welcome to the workshop-portal wiki!
 
-##ER-Diagram Of The Existing System##
-![](https://cloud.githubusercontent.com/assets/1652117/18094198/edac729c-6ed2-11e6-8f20-35f2b18ec200.png)
+In [[General]] you can find all basic information. Stuff like Wiki rules and a workflow description is there.
+
+If you are new, you might be interested in some [[Tutorials]].
+
+[[Use Cases and Functionality]] contains all information regarding system behaviour.
+
+All documentation not in the code and tests themselves can be found in [[Code Documentation]]
