@@ -3,3 +3,5 @@
 [[Wiki Rules]]
 
 [[Workflow]]
+
+[[Coding Standards]]
