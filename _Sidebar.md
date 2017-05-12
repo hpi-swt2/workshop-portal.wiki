@@ -1,7 +1,7 @@
-[[Allgemeines]]
+[[General]]
 
 [[Tutorials]]
 
-[[Use Cases und Funktionen]]
+[[Use Cases and Functions]]
 
-[[Code Dokumentation]]
+[[Code Documentation]]
