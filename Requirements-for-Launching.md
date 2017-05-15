@@ -1,5 +1,7 @@
 Meeting Notes from Thursday, 12. May 2017.
 
+
+
 **Data Protection:**
 
 Our data protection commissioner wishes for the option to log in [w/ OpenID and/or oAuth](https://github.com/hpi-schuelerklub/workshop-portal/issues/637). We should do some research on how this would benefit data protection and which of those works better for this use case. They seemed to prefer OpenID and it is supposedly the standard. 
@@ -12,3 +14,36 @@ Apparently Data Protection only allows storing sensitive data for a limited amou
 **Opt In:**
 
 We need users [confirming their wish to create an account](https://github.com/hpi-schuelerklub/workshop-portal/issues/638). This should be done via e-mail w/ a link to click on in order to opt in.
+
+
+
+---------------
+WIP
+---------------
+**Feature-Requests**
+- Double opt-in für erstellen des accounts
+- openID oAuth
+- Daten Verschlüsselt speichern
+- Allergien etc von Personendaten trennen -> andere Datenbank (Bundesdatenschutzgesetz)
+- Allergien und Notfalltelefonnummern raus nehmen 
+- Allergien zu “Essgewohnheiten” umbenennen -> dann juristisch weniger wert, daher dann nicht anders speichern nötig?
+- Daten sicher löschen, auch aus Backups
+- Sensible daten löschen nach Veranstaltung, nicht sensible (user name, password) nach x (= 4?) Jahren
+- Abgelehnt sofort löschen, Nachrücker nicht
+- Exportfunktion für diese daten (für Stiftung, denn Dokumentation ist ein Zweck): Name, Geburtsjahr, Jahr wo anwesend
+- Bei Teilnehmermails nur versteckte empfänger erlauben
+- Erlaubte Dateitypen spezifizieren, entsprechend Virenchecks einbauen
+- Datenschutzerklärung auf Webseite stellen, bei Registrierung verlinken
+- Flexibilität bei Deadline-Änderungen sicherstellen
+
+**Weitere Absprachen**
+- CD umsetzen, Integration in HPI-Website klären, kein Designbruch entstehen lassen (mit Frank und der ÖA)
+- Deployment klären, Absprache mit den Admins
+
+**Anmerkungen zur Schülerklub Arbeit:**
+
+- Vorher angeben, was es für Essensoptionen geben wird
+- Einverständnisserklärungen in zukunft per Post? Statt Digital?
+- Eltern bei Mails mit einbeziehen? Alle wichtigen Infos auf ein PDF Dokument und unterschreiben lassen
+- Idee: Erlaubnis einholen zum herausgeben der Teilnehmerliste für Fahrgemeinschaften
+
