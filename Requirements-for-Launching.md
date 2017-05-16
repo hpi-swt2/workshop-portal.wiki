@@ -15,14 +15,17 @@ Apparently Data Protection only allows storing sensitive data for a limited amou
 
 We need users [confirming their wish to create an account](https://github.com/hpi-schuelerklub/workshop-portal/issues/638). This should be done via e-mail w/ a link to click on in order to opt in.
 
+**Delete sensitive Data and Back-Up Strategy**
+https://github.com/hpi-schuelerklub/workshop-portal/issues/643
+https://github.com/hpi-schuelerklub/workshop-portal/issues/642
+
+
 
 
 ---------------
 WIP
 ---------------
 **Feature-Requests**
-- Double opt-in für erstellen des accounts
-- openID oAuth
 - Daten Verschlüsselt speichern
 - Allergien etc von Personendaten trennen -> andere Datenbank (Bundesdatenschutzgesetz)
 - Allergien und Notfalltelefonnummern raus nehmen 
