@@ -24,6 +24,14 @@ https://github.com/hpi-schuelerklub/workshop-portal/issues/643
 https://github.com/hpi-schuelerklub/workshop-portal/issues/642
 
 
+**Security:**
+- only allow upload of PDF files for applicants
+- check for viruses within those files
+
+[see here](https://github.com/hpi-schuelerklub/workshop-portal/issues/645)
+
+
+
 
 
 
@@ -41,7 +49,6 @@ WIP
 - Sensible daten löschen nach Veranstaltung, nicht sensible (user name, password) nach x (= 4?) Jahren
 - Abgelehnt sofort löschen, Nachrücker nicht
 - Exportfunktion für diese daten (für Stiftung, denn Dokumentation ist ein Zweck): Name, Geburtsjahr, Jahr wo anwesend
-- Erlaubte Dateitypen spezifizieren, entsprechend Virenchecks einbauen
 - Datenschutzerklärung auf Webseite stellen, bei Registrierung verlinken
 - Flexibilität bei Deadline-Änderungen sicherstellen
 
