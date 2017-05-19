@@ -1,5 +1,3 @@
-[[Deployment & Config]]
-
 [[E Mail]]
 
 [[JavaScript Tests]]
