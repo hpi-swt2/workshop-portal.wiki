@@ -9,6 +9,8 @@ Besides that a nice feature that might be useful to user. Should be implemented.
 
 Only allow for [BCC Mails to pupils](https://github.com/hpi-schuelerklub/workshop-portal/issues/641).  
 
+Don't ask for sensitive data - [show warnings](https://github.com/hpi-schuelerklub/workshop-portal/issues/646)
+
 
 
 **Log In:**
