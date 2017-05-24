@@ -30,6 +30,9 @@ https://github.com/hpi-schuelerklub/workshop-portal/issues/642
 
 [see here](https://github.com/hpi-schuelerklub/workshop-portal/issues/645)
 
+**ÖA**
+- [export student data](https://github.com/hpi-schuelerklub/workshop-portal/issues/647)
+
 
 
 
